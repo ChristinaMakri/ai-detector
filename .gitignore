@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+*.egg
+
+# Node
+node_modules/
+dist/
+.env
+
+# Models cache
+.cache/
+*.pt
+*.bin
+
+# OS
+.DS_Store
+Thumbs.db
